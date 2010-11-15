@@ -1,4 +1,4 @@
-![Grape](https://github.com/downloads/intridea/grape/grape_logo.svg)
+[[grape_logo.png|alt=Grape]]
 
 Grape is a RESTful API microframework built to easily and quickly produce APIs for Ruby-based web applications.
 
