@@ -1,3 +1,9 @@
+Grape is a RESTful API microframework built to easily and quickly produce APIs for Ruby-based web applications.
+
+## Documentation
+
+* [[Roadmap]] - A list of features that are planned or scheduled for future versions.
+
 ## Resources
 
 * [API Documentation](http://intridea.github.com/grape) - YARD documentation for the Grape API.
