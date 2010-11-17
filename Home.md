@@ -1,4 +1,4 @@
-[[grape_logo.png|alt=Grape]]
+<p align='center'>[[grape_logo.png|alt=Grape]]</p>
 
 Grape is a RESTful API microframework built to easily and quickly produce APIs for Ruby-based web applications.
 
