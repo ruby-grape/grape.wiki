@@ -1,5 +1,7 @@
 # Changelog
 
+### 0.1.5 ([Commits](https://github.com/intridea/grape/compare/v0.1.4...v0.1.5))
+
 ### 0.1.4 ([Commits](https://github.com/intridea/grape/compare/v0.1.3...v0.1.4))
 
 * Updated to Bundler gem dependencies.
