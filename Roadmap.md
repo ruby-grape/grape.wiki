@@ -1,9 +1,9 @@
 ### Near Future
 
-* Support for XML formatting **[done]**
-* Multiple-file APIs **[done]**
-* OAuth 1.0a and 2.0 authentication support **[done?]**
-* Filters/Callbacks **[done]**
+* Support for XML formatting
+* Multiple-file APIs
+* OAuth 1.0a and 2.0 authentication support
+* Filters/Callbacks
 
 ### Medium Future
 
