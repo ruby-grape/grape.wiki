@@ -27,3 +27,15 @@ Usage:
         
         "World"
     end
+
+Testing:
+
+    it "should return a 304 not modified" do
+        get "/categories"
+        last_response.status.should == 200
+    
+        @category_etag = last_response.header["ETag"]
+    
+        get "/categories", nil, { "HTTP_ETAG" => @category_etag }
+        last_response.status.should == 304
+    end
