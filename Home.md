@@ -6,7 +6,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 
 * [[Changelog]] - A list of changes as new versions of Grape are released.
 * [[Roadmap]] - A list of features that are planned or scheduled for future versions.
-* [ETags in Grape](ETags-in-Grape) - Using ETags in Grape
+* [ETags in Grape](wiki/ETags-in-Grape) - Using ETags in Grape
 
 ## Resources
 
