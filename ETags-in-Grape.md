@@ -39,3 +39,8 @@ Testing:
         get "/categories", nil, { "HTTP_ETAG" => @category_etag }
         last_response.status.should == 304
     end
+
+Checksum tables:
+
+    checksum = ActiveRecord::Base.connection.select_all("CHECKSUM TABLE #{Category.table_name}").to_a.first["Checksum"]
+    compare_etag(checksum)
