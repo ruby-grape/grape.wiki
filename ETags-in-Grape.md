@@ -1,4 +1,4 @@
-# Grape Examples
+# ETags
 
 It's common practice to use ETags in REST api's. If a client passes an ETag header to an API and the ETag's don't match. The server will respond with a 200 ok and it's response body. If the ETags match, it will return a 304 Not Modified.
 
