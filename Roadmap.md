@@ -17,3 +17,7 @@
 
 * Streaming API support
 * PubSubHubBub
+
+### Requests
+
+* JSONP
