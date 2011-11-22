@@ -17,6 +17,8 @@
 
 * Streaming API support
 * PubSubHubBub
+* Versioning deprecation support
+* Versioned entities
 
 ### Requests
 
