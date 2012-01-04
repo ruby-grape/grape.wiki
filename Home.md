@@ -12,6 +12,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 
 ## Resources
 
+* [Google Group](https://groups.google.com/group/ruby-grape) - Get Grape help here.
 * [API Documentation](http://intridea.github.com/grape) - YARD documentation for the Grape API.
 * [The Grapes of Rapid](http://confreaks.net/videos/475-rubyconf2010-the-grapes-of-rapid) - RubyConf 2010 presentation about Grape. [Slides](https://github.com/downloads/intridea/grape/The%20Grapes%20of%20Rapid.pdf)
 * [ConfAsk Source](https://github.com/mbleigh/conf_ask) - Source for the example Grape application demonstrated in the Grapes of Rapid talk at RubyConf 2010.
