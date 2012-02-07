@@ -19,3 +19,17 @@ Headers are available through the `env` hash object.
     # ...
   end
 ```
+
+Caveat: Headers are stored a bit differently in `env` because the webserver / middleware reformats them.
+Here's an example for this:
+> curl -H "Secret-Password: foobar" http://domain.example/api/do_something
+
+```ruby
+  get do
+    # this won't work because env['Secret-Password'] is nil
+    error! 'Unauthorized', 401 unless env['Secret-Password'] == 'swordfish'
+    
+    # this works 
+    error! 'Unauthorized', 401 unless env['HTTP_SECRET_PASSWORD'] == 'swordfish'
+  end
+```
