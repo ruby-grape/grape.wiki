@@ -1,6 +1,6 @@
 ## Parameters
 
-Parameters are available just like they would be in a Rails application - through the `params` hash object. This include `GET` and `POST` parameters, along with any named parameters you specify in your route strings.
+Parameters are available just like they would be in a Rails application - through the `params` hash object. This includes `GET` and `POST` parameters, along with any named parameters you specify in your route strings.
 
 ```ruby
   get do
