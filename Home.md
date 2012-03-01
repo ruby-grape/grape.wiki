@@ -19,4 +19,4 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Grape API Mounted on Rack w/ Static Pages](http://code.dblock.org/grape-api-mounted-on-rack-w-static-pages) - A blog post explaining how to go about mounting a basic API for a Rack app that can also serve static pages.
 * [Example Rails implementation](http://martinciu.com/2011/01/mounting-grape-api-inside-rails-application.html) - A blog post explaining how to go about building a basic API for a Rails app using 3.x or 2.3x.
 * [Another Example of Basic Rails implementation](http://www.ruby-on-rails-outsourcing.com/2011/07/22/build-a-basic-api-in-a-rails-3-application/) - A short but detailed blog post showing how to set up a simple Grape API in Rails 3
-* [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devicse/Warden authentication.
+* [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devise/Warden authentication.
