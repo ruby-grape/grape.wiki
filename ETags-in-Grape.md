@@ -1,11 +1,11 @@
 # ETags
 
-It's common practice to use ETags in REST api's. If a client passes an ETag header to an API and the ETag's don't match. The server will respond with a 200 ok and it's response body. If the ETags match, it will return a 304 Not Modified.
+It's common practice to use ETags in REST APIs. If a client passes an ETag header to an API and the ETags don't match, the server will respond with a 200 OK and its response body. If the ETags match, it will return a 304 Not Modified.
 
-Lets say we have an iPhone app that is displaying categories. It's unnecessary to call an API asking for the categories every time a user views them. So we store them on the device with the current version (ETag).
+Let's say we have an iPhone app that is displaying categories. It's unnecessary to call an API asking for the categories every time a user views them. So we store them on the device with the current version (ETag).
 
-1. User taps "Categories"
-2. iPhone calls API for the list of categories, includes an ETag.
+1. User taps "Categories".
+2. iPhone calls API for the list of categories, including an ETag.
 3. iPhone receives the data, stores them along with the ETag passed back.
 4. If the iPhone passes the ETag back to the API a second time and they match, the API returns 304 not modified error. No need to invalidate the categories in the cache.
 
