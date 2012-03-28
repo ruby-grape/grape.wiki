@@ -4,7 +4,6 @@
 * Multiple-file APIs
 * OAuth 1.0a and 2.0 authentication support
 * Filters/Callbacks
-* Entity inheritance - entity base class, inherits exposures
 * Entity formatters - e.g. Timestamp formatter
 
 ### Medium Future
