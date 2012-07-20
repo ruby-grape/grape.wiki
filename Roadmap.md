@@ -1,7 +1,6 @@
 ### Near Future
 
 * Support for XML formatting
-* Multiple-file APIs
 * OAuth 1.0a and 2.0 authentication support
 * Filters/Callbacks
 
@@ -9,7 +8,6 @@
 
 * YARD extensions for self-documenting APIs
 * Plugin System for easy extension
-* Internal API Access
 * Rate Limiting
 * Lifecycle Automation
 
@@ -20,6 +18,3 @@
 * Versioning deprecation support
 * Versioned entities
 
-### Requests
-
-* JSONP
