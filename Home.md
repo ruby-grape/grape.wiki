@@ -2,10 +2,9 @@
 
 Grape is a RESTful API microframework built to easily and quickly produce APIs for Ruby-based web applications.
 
-## Documentation
+## General Stuff
 
 * [[Roadmap]] - A list of features that are planned or scheduled for future versions.
-* [ETags in Grape](wiki/ETags-in-Grape) - Using ETags in Grape
 
 ## Gems
 
@@ -22,4 +21,4 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Example Rails implementation](http://martinciu.com/2011/01/mounting-grape-api-inside-rails-application.html) - A blog post explaining how to go about building a basic API for a Rails app using 3.x or 2.3x.
 * [Another Example of Basic Rails implementation](http://www.ruby-on-rails-outsourcing.com/2011/07/22/build-a-basic-api-in-a-rails-3-application/) - A short but detailed blog post showing how to set up a simple Grape API in Rails 3
 * [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devise/Warden authentication.
-* [Building RESTful APIs with Grape](http://www.slideshare.net/dblockdotorg/building-restful-apis-w-grape) - NYC.rb presentation about Grape in 2011.
+* [ETags in Grape](wiki/ETags-in-Grape) - Using ETags in Grape RESTful APIs with Grape](http://www.slideshare.net/dblockdotorg/building-restful-apis-w-grape) - NYC.rb presentation about Grape in 2011.
