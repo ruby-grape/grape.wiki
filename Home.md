@@ -28,3 +28,4 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devise/Warden authentication.
 * [ETags in Grape](wiki/ETags-in-Grape) - Using ETags in Grape 
 * [RESTful APIs with Grape](http://www.slideshare.net/dblockdotorg/building-restful-apis-w-grape) - NYC.rb presentation about Grape in 2011.
+* [Grape and Rails Path Helpers](https://github.com/intridea/grape/wiki/Grape-and-Rails-Path-Helpers)
