@@ -1,4 +1,4 @@
-In order to have path helpers available in grape methods, add the following code:
+In order to have path helpers available in grape methods, add the following code to an initializer, `config/initializers/grape.rb`:
 
 ```ruby
 module Grape
