@@ -2,20 +2,20 @@ In order to have path helpers available in grape methods, add the following code
 
 ```ruby
 module MyAppGrapeEntitySetup
-    extend ActiveSupport::Concern
+  extend ActiveSupport::Concern
 
-    module ClassMethods
-      include Rails.application.routes.url_helpers
-      def default_url_options
-        {host: ::Rails.application.config.action_mailer.default_url_options[:host]}
-      end
+  module ClassMethods
+    include Rails.application.routes.url_helpers
+    def default_url_options
+      {host: ::Rails.application.config.routes.default_url_options[:host]}
     end
+  end
 end
 
 module Grape
   class Endpoint
     include Rails.application.routes.url_helpers
-    default_url_options[:host] = ::Rails.application.config.action_mailer.default_url_options[:host]  
+    default_url_options[:host] = ::Rails.application.config.routes.default_url_options[:host]  
   end
 
   class Entity
