@@ -1,8 +1,8 @@
 ### Near Future
 
-* Support for XML formatting
 * OAuth 1.0a and 2.0 authentication support
 * Filters/Callbacks
+* Hypermedia Support
 
 ### Medium Future
 
