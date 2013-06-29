@@ -13,6 +13,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [newrelic-grape](https://github.com/flyerhzm/newrelic-grape) - NewRelic instrumentation for Grape.
 * [grape-rabl](https://github.com/LTe/grape-rabl) - Use Rabl templates in Grape.
 * [grape-active_model_serializers](https://github.com/jrhe/grape-active_model_serializers) - Use `ActiveModel::Serializers` with Grape.
+* [grape-api-example](https://github.com/cutalion/grape-api-example) - Grape on Rack with ActiveRecord and w/o Rails, Roar Representers, Swagger and FDoc.
 
 ## Apps
 
