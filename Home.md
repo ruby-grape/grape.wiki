@@ -24,7 +24,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Another Example of Basic Rails implementation](http://www.ruby-on-rails-outsourcing.com/2011/07/22/build-a-basic-api-in-a-rails-3-application/) - A short but detailed blog post showing how to set up a simple Grape API in Rails 3
 * [A Sample Blogging API](https://github.com/bloudraak/grape-sample-blog-api) - An API for an over-simplified blogging system that directly interacts with the database models.
 * [A Grape w/ Warden Sample](https://github.com/wafendy/grape_warden) - A Grape API mounted on Rack with very simple authentication using Warden.
-* [Grape on Rack w/ ActiveRecord](https://github.com/cutalion/grape-api-example) - A Grape API mounted on Rack without Rails, but using ActiveRecord, Roar Representers, Swagger and FDoc.
+* [Grape on Rack w/ ActiveRecord](https://github.com/cutalion/grape-api-example) - Grape API mounted on Rack, using ActiveRecord, Roar Representers, Swagger and FDoc.
 
 ## Resources
 
