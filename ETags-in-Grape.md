@@ -14,7 +14,7 @@ Now how do you do this in Grape? Simple! Make a helper method that can compare E
     helpers do
         def compare_etag(respond_etag)
             respond_etag = respond_etag.to_s
-            error!("Not Modified", 304) if request.env["HTTP_ETAG"] == respond_etag
+            error!("Not Modified", 304) if request.env["HTTP_IF_NONE_MATCH"] == respond_etag
 
             header "ETag", respond_etag
         end
