@@ -36,7 +36,6 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [API Documentation](http://intridea.github.com/grape) - YARD documentation for the Grape API.
 * [The Grapes of Rapid](http://confreaks.net/videos/475-rubyconf2010-the-grapes-of-rapid) - RubyConf 2010 presentation about Grape. [Slides](https://github.com/downloads/intridea/grape/The%20Grapes%20of%20Rapid.pdf)
 * [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devise/Warden authentication.
-* [ETags in Grape](wiki/ETags-in-Grape) - Using ETags in Grape 
 * [RESTful APIs with Grape](http://www.slideshare.net/dblockdotorg/building-restful-apis-w-grape) - NYC.rb presentation about Grape in 2011.
 * [Grape and Rails Path Helpers](https://github.com/intridea/grape/wiki/Grape-and-Rails-Path-Helpers)
 * [From Zero to API Cache in 10 Minutes](http://www.confreaks.com/videos/986-goruco2012-from-zero-to-api-cache-w-grape-mongodb-in-10-minutes) - a 10-minute talk at GoRuCo 2012 about API caching with Grape.
