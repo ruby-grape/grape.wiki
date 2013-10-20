@@ -19,7 +19,8 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 
 * [Grape API Mounted on Rack w/ Static Pages](https://github.com/dblock/grape-on-rack) - A sample Grape app mounted on Rack along with [a blog post](http://code.dblock.org/grape-api-mounted-on-rack-w-static-pages)) explaining how to go about mounting a basic API for a Rack app that can also serve static pages.
 * [Grape API Mounted on Rails](https://github.com/dblock/grape-on-rails) - A sample Grape app mounted on Rails.
-* [Grape w/ Goliath](https://github.com/djones/grape-goliath-example) - An example app using Goliath and Grape running on Heroku with Postgres, using a non-blocking flavor of ActiveRecord and the non-blocking Postgres database adapter.
+* [Grape API Mounted behind Goliath](https://github.com/dblock/grape-on-goliath) - A sample Grape app mounted behind the Goliath web server.
+* [Grape on Goliath on Heroku with Postres](https://github.com/djones/grape-goliath-example) - An example app using Goliath and Grape running on Heroku with Postgres, using a non-blocking flavor of ActiveRecord and the non-blocking Postgres database adapter.
 * [Goliath + Grape + MongoDB, on Heroku](https://github.com/lgs/GGM) - Experimenting with Goliath asyncronous ruby web server framework, Grape APIs, gitwatcher.com data on MongoLAB/MongoDB and Heroku PAAS.
 * [ConfAsk Source](https://github.com/mbleigh/conf_ask) - Source for the example Grape application demonstrated in the Grapes of Rapid talk at RubyConf 2010.
 * [Example Rails implementation](http://martinciu.com/2011/01/mounting-grape-api-inside-rails-application.html) - A blog post explaining how to go about building a basic API for a Rails app using 3.x or 2.3x.
