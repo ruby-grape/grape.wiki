@@ -6,7 +6,7 @@ module Paperclip
   class HashieMashUploadedFileAdapter < AbstractAdapter
 
     def initialize(target)
-      @tempfile, @content_type, @size = target.tempfile, target.type, target.size
+      @tempfile, @content_type, @size = target.tempfile, target.type, target.tempfile.size
       self.original_filename = target.filename
     end
 
