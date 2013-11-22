@@ -14,6 +14,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape-rabl](https://github.com/LTe/grape-rabl) - Use Rabl templates in Grape.
 * [grape-active_model_serializers](https://github.com/jrhe/grape-active_model_serializers) - Use `ActiveModel::Serializers` with Grape.
 * [grape-entity](https://github.com/intridea/grape-entity) - Grape's Entity is an API focused facade that sits on top of an object model.
+* [grape-rails-cache](https://github.com/monterail/grape-rails-cache) - `Rails.cache`-based client and server side caching.
 
 ## Apps
 
