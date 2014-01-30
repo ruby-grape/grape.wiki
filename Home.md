@@ -21,6 +21,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 ## Apps
 
 * [Grape API Mounted on Rack w/ Static Pages](https://github.com/dblock/grape-on-rack) - A sample Grape app mounted on Rack along with [a blog post](http://code.dblock.org/grape-api-mounted-on-rack-w-static-pages)) explaining how to go about mounting a basic API for a Rack app that can also serve static pages.
+*[Grape API Mounted on Rack w/ Dummy API data](https://github.com/kunovsky/Grape_on_rack_sqlite3) - A sample Grape app mounted on Rack using Sqlite3 and a custom ORM.
 * [Grape API Mounted on Rails](https://github.com/dblock/grape-on-rails) - A sample Grape app mounted on Rails.
 * [Grape API Mounted behind Goliath](https://github.com/dblock/grape-on-goliath) - A sample Grape app mounted behind the Goliath web server.
 * [Grape API Mounted on Padrino](https://github.com/dblock/grape-on-padrino) - A sample Grape app mounted on the Padrino web framework.
