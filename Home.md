@@ -48,3 +48,4 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [From Zero to API Cache in 10 Minutes](http://www.confreaks.com/videos/986-goruco2012-from-zero-to-api-cache-w-grape-mongodb-in-10-minutes) - a 10-minute talk at GoRuCo 2012 about API caching with Grape.
 * [OAuth2: Protect Grape API with Doorkeeper](http://blog.yorkxin.org/posts/2013/11/05/oauth2-tutorial-grape-api-doorkeeper-en) - a tutorial for protecting a Grape API with OAuth 2 protocol using Doorkeeper and Ruby on Rails with a [working sample](https://github.com/chitsaou/oauth2-api-sample).
 * [Uploaded file and paperclip](https://github.com/intridea/grape/wiki/Uploaded-file-and-paperclip)
+* [Combine Swagger with Grape to create an interactive documentation of your api](http://bitboxer.de/2014/02/09/grape/)
