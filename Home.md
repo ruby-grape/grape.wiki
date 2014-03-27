@@ -33,7 +33,8 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Grape with ROAR](https://github.com/CansaSCitySchuffle/grape-roar-example) - Example of Grape using Roar with header versioning, API inheritance and Swagger.
 * [Grape with Paperclip](https://github.com/omarfouad/rails_api_with_ajax_upload) - Example of a Grape API mounted on Rails, to upload files with Paperclip & pure AJAX. Details in [this blog post](http://omarfouad.com/blog/2013/08/18/file-upload-api-with-grape-and-rails/).
 * [Grape ToDo API](https://github.com/mateuszkosmider/todo-grape-api) - A ToDo application. 
- 
+* [Grape w/ Rack-OAuth2](https://github.com/balauru/grape-oauth2-sample) - Rack app running a Grape API and secured via OAuth2 via rack-oauth2.
+
 ## Resources
 
 * [Google Group](https://groups.google.com/group/ruby-grape) - Get Grape help here.
