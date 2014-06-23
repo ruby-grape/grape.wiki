@@ -41,6 +41,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 
 * [Google Group](https://groups.google.com/group/ruby-grape) - Get Grape help here.
 * [API Documentation](http://intridea.github.com/grape) - YARD documentation for the Grape API.
+* [Anatomy of a Ruby Gem: Grape](https://vimeo.com/98830727) - A screencast digging through the internals of Grape.
 * [The Grapes of Rapid](http://confreaks.net/videos/475-rubyconf2010-the-grapes-of-rapid) - RubyConf 2010 presentation about Grape. [Slides](https://github.com/downloads/intridea/grape/The%20Grapes%20of%20Rapid.pdf)
 * [API Authentication w/ Devise](http://code.dblock.org/grape-api-authentication-w-devise) - A tutorial on how to use Grape with Devise/Warden authentication.
 * [RESTful APIs with Grape](http://www.slideshare.net/dblockdotorg/building-restful-apis-w-grape) - NYC.rb presentation about Grape in 2011.
