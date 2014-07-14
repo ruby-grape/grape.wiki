@@ -125,6 +125,22 @@ module Grape
 end
 ```
 
+If you'r using grape entity you can also add this to the initializer:
+
+```ruby
+
+require 'grape-entity'
+
+module Grape  
+  class Entity
+    def url_helper
+      options[:env]['api.endpoint'].url_helper
+    end
+  end
+end
+
+```
+
 With this in place you can use the url helpers like this `url_helper.root_path` in you'r end point.
 
 
