@@ -15,6 +15,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape-shaman_cache](https://github.com/wjp2013/grape-shaman_cache) - HTTP and server side cache integration for a non-Rails application and Jbuilder.
 * [grape-kaminari](https://github.com/monterail/grape-kaminari) - [kaminari](https://github.com/amatsuda/kaminari) paginator integration for Grape
 * [grape-papertrail](https://github.com/sardaukar/grape-papertrail) - [PaperTrail](https://github.com/airblade/paper_trail) integration for Grape
+* [grape_api_signature](https://github.com/faber-lotto/grape_api_signature) - A RACK-Based  AWS Style signature authentication for grape API
 
 ## Apps
 
