@@ -13,9 +13,10 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape-entity](https://github.com/intridea/grape-entity) - Grape's Entity is an API focused facade that sits on top of an object model.
 * [grape-rails-cache](https://github.com/monterail/grape-rails-cache) - `Rails.cache`-based client and server side caching.
 * [grape-shaman_cache](https://github.com/wjp2013/grape-shaman_cache) - HTTP and server side cache integration for a non-Rails application and Jbuilder.
-* [grape-kaminari](https://github.com/monterail/grape-kaminari) - [kaminari](https://github.com/amatsuda/kaminari) paginator integration for Grape
-* [grape-papertrail](https://github.com/sardaukar/grape-papertrail) - [PaperTrail](https://github.com/airblade/paper_trail) integration for Grape
-* [grape_api_signature](https://github.com/faber-lotto/grape_api_signature) - A RACK-Based  AWS Style signature authentication for grape API
+* [grape-kaminari](https://github.com/monterail/grape-kaminari) - [kaminari](https://github.com/amatsuda/kaminari) paginator integration for Grape.
+* [grape-papertrail](https://github.com/sardaukar/grape-papertrail) - [PaperTrail](https://github.com/airblade/paper_trail) integration for Grape.
+* [grape_api_signature](https://github.com/faber-lotto/grape_api_signature) - A RACK-Based  AWS Style signature authentication for grape API.
+* [grape-reload](https://github.com/AlexYankee/grape-reload) - Expiremental approach for providing reloading of Grape-based rack applications in dev.
 
 ## Apps
 
