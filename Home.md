@@ -17,7 +17,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape-papertrail](https://github.com/sardaukar/grape-papertrail) - [PaperTrail](https://github.com/airblade/paper_trail) integration for Grape.
 * [grape_api_signature](https://github.com/faber-lotto/grape_api_signature) - A RACK-Based  AWS Style signature authentication for grape API.
 * [grape-reload](https://github.com/AlexYankee/grape-reload) - Expiremental approach for providing reloading of Grape-based rack applications in dev.
-* [wine_bouncer](https://github.com/Antek-drzewiecki/wine_bouncer) - Doorkeeper OAuth2 authorization middleware for grape APIs.
+* [wine_bouncer](https://github.com/antek-drzewiecki/wine_bouncer) - Doorkeeper OAuth2 authorization middleware for grape APIs.
 
 ## Apps
 
