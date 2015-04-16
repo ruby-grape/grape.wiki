@@ -21,6 +21,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [wine_bouncer](https://github.com/antek-drzewiecki/wine_bouncer) - Doorkeeper OAuth2 authorization middleware for grape APIs.
 * [grape-cache](https://github.com/AlexYankee/grape-cache) - Another Grape middleware-style caching gem.
 * [grape-throttle](https://github.com/xevix/grape-throttle) - Provides a simple endpoint-specific throttling mechanism.
+* [grape_logging](https://github.com/aserafin/grape_logging) - Provides simple request logging capabilities (response code, path, parameters, request time, etc)
 
 ## Apps
 
