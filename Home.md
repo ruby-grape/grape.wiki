@@ -47,6 +47,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Grape w/ Rack-OAuth2](https://github.com/balauru/grape-oauth2-sample) - Rack app running a Grape API and secured via OAuth2 via rack-oauth2.
 * [Accept-Version Header example](https://github.com/williamn/notes) - Grape app mounted on Rails with `:accept_version_header` versioning strategy.
 * [Rails-Grape-Entity](https://github.com/philcallister/rails-grape-entity) - a TODO app with grape and grape-entity.
+* [Grape w/ Rack + MongoDB](https://github.com/thiagogsr/grape-bootstrap) - a bootstrap app to help you to start a Grape application without Rails
 
 ## Resources
 
