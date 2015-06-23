@@ -25,6 +25,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape_logging](https://github.com/aserafin/grape_logging) - Provides simple request logging capabilities (response code, path, parameters, request time, etc).
 * [grape-present_cache](https://github.com/u2/grape-present_cache) - Grape fragment cache.
 * [grape-scaffold](https://github.com/icicletech/grape-scaffold) - An API scaffold generator for Rails.
+* [grape-oink](https://github.com/xevix/grape-oink) - identify routes which significantly increase VM heap size using [oink parser](https://github.com/noahd1/oink)
 
 ## Apps
 
