@@ -53,6 +53,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [Grape w/ Rack + MongoDB](https://github.com/thiagogsr/grape-bootstrap) - a bootstrap app to help you to start a Grape application without Rails
 * [Gitlab](https://github.com/gitlabhq/gitlabhq) - real world example of working grape API in git 
 * [zup-api](https://github.com/LaFabbrica/zup-api/) - large nicely structured grape app
+* [evercam-api][https://github.com/evercam/evercam-api] - Grape application that manages all communication between Evecam Media & Evercam Clients
 
 ## Resources
 
