@@ -27,6 +27,7 @@ Grape is a RESTful API microframework built to easily and quickly produce APIs f
 * [grape-scaffold](https://github.com/icicletech/grape-scaffold) - An API scaffold generator for Rails.
 * [grape-oink](https://github.com/xevix/grape-oink) - identify routes which significantly increase VM heap size using [oink parser](https://github.com/noahd1/oink)
 * [grape-api-generator](https://github.com/vinh0604/grape-api-generator) - Some rails generators to help quickly bootstrap new Grape API structure.
+* [grape-route-helpers](https://github.com/reprah/grape-route-helpers) - Path helpers for Grape APIs, similar to Rails' named path helpers.
 
 ## Apps
 
