@@ -141,7 +141,7 @@ end
 
 ```
 
-With this in place you can use the url helpers like this `url_helper.root_path` in you'r end point.
+With this in place you can use the url helpers like this `url_helper.root_path` in your end point.
 
 
 
