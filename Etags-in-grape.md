@@ -1,1 +1,0 @@
-You probably came from http://madhatted.com/2013/3/19/suggested-rest-api-practices looking for something like https://developers.facebook.com/docs/reference/ads-api/etags-reference/ or http://fideloper.com/api-etag-conditional-get
